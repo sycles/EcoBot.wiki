@@ -1,7 +1,8 @@
 # Welcome to EcoBot
 EcoBot is an economy based discord bot and website made with the focus of keeping you from ever being bored.
-
+  
 ## Getting Started 🚀
+### Applying 💼
 To get started as a new player you will need to apply for a job using the `;apply` command. Doing ;apply without any arguments will give you a list of available jobs. 
 To apply for a job you should add the name of the job as an argument `;apply <name>`.
 
@@ -11,7 +12,9 @@ To apply for a job you should add the name of the job as an argument `;apply <na
 
 > **Note:** When applying for the first time you have a 100% chance of getting the job, however if you get fired from your job and apply again you have an 80% chance of getting the job.
 
+***
 
+### Working 💼
 Now that you have applied for your very first job, you want to start earning money right? Working is really simple, just type the `;work` command then unscramble the word it tells you to, and you've earned some money!
 
 
