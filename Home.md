@@ -1,4 +1,4 @@
-#Welcome to EcoBot!
+# Welcome to EcoBot!
 
 This is a bot based around economy, everything you do gets you money, experience, and a place higher up on the leaderboard.
 
