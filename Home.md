@@ -1,6 +1,6 @@
 # Welcome to EcoBot!
 
-This is a bot based around economy, everything you do gets you money, experience, and a place higher up on the leaderboard.
+This is a bot based around an economic system to give those in your server something to do when they get bored. Everything you do gets you money, experience points, a place higher up on the leaderboard, and most of all, something to cure boredom
 
 ## Starting out
 
