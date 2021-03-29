@@ -1,4 +1,4 @@
-# mining
+# Mining
 
 How to mine in EcoBot
 
@@ -21,4 +21,4 @@ Each ore has a different chance of being mined which will be shown below along w
 
 >2% chance to break your pickaxe
 
->2minute cooldown
+>2 minute cooldown
